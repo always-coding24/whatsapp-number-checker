@@ -1,0 +1,5 @@
+node_modules/
+sessions/
+existed_numbers_cache.json
+.env
+.DS_Store

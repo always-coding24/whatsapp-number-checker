@@ -1,0 +1,21 @@
+{
+  "name": "number-checker",
+  "version": "1.0.0",
+  "description": "WhatsApp Number Checker with Telegram Bot",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "6.6.0",
+    "axios": "latest",
+    "express": "latest",
+    "fs-extra": "latest",
+    "node-cache": "latest",
+    "node-telegram-bot-api": "^0.66.0",
+    "pino": "latest",
+    "qrcode": "^1.5.4"
+  },
+  "author": "Israel Dev",
+  "license": "ISC"
+}
